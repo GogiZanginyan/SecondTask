@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SecondTask</string>
+    <string name="info_text">
+        A cappuccino is an approximately 150 ml (5 oz) beverage, with 25 ml of espresso coffee and 85ml of fresh milk the fo.. <font color='#FFA500'><b> Read More</b></font>
+</string>
+    <string name="old_price"><strike>$ 2.0</strike></string>
+
+</resources>
